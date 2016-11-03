@@ -31,7 +31,7 @@
 | [ROS Integration](https://github.com/robotology/yarp/labels/Component%3A%20ROS%20Integration)                         | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 | [Tests](https://github.com/robotology/yarp/labels/Component%3A%20Tests)                                               | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 | [Tool - yarp](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarp)                               | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
-| [Tool - yarpdatadumper](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpdatadumper)           | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
+| [Tool - yarpdatadumper](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpdatadumper)           | [@pattacini](https://github.com/robotology/yarp/issues?q=is%3Aopen%20assignee%3Apattacini) |
 | [Tool - yarplogger-console](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarplogger-console)   | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
 | [Tool - yarpmanager-console](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpmanager-console) | [@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan) |
 | [Tool - yarprobotinterface](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarprobotinterface)   | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
