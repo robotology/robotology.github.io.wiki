@@ -42,3 +42,11 @@
 
 | Component                 | Maintainer                         |
 | ------------------------- |:----------------------------------:|
+
+
+# [Q&A](https://github.com/robotology/QA)
+[@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini)
+
+
+# [icub-support](https://github.com/robotology/icub-support)
+[@julijenv](https://github.com/issues?q=is%3Aopen%20assignee%3Ajulijenv)
