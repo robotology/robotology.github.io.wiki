@@ -1,6 +1,4 @@
-# Robotology Maintainers
-
-## [yarp](https://github.com/robotology/yarp)
+# [yarp](https://github.com/robotology/yarp)
 
 | Component                                                                                                             | Maintainer |
 | --------------------------------------------------------------------------------------------------------------------- |:----------:|
@@ -40,7 +38,7 @@
 | [Tool - yarpserver](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpserver)                   | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 
 
-## [icub-main](https://github.com/robotology/yarp)
+# [icub-main](https://github.com/robotology/yarp)
 
 | Component                 | Maintainer                         |
 | ------------------------- |:----------------------------------:|
