@@ -42,7 +42,7 @@
 
 | Component                 | Maintainer                         |
 | ------------------------- |:----------------------------------:|
-
+| Cartesian controllers | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
 
 # [Q&A](https://github.com/robotology/QA)
 [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini)
