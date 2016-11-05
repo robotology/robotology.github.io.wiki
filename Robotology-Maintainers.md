@@ -42,7 +42,11 @@
 
 | Component                 | Maintainer                         |
 | ------------------------- |:----------------------------------:|
-| Cartesian controllers | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
+| [libraries](https://github.com/robotology/icub-main/tree/master/src/libraries) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
+| [modules](https://github.com/robotology/icub-main/tree/master/src/modules) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
+| [simulators](https://github.com/robotology/icub-main/tree/master/src/modules) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha) |
+| [tools](https://github.com/robotology/icub-main/tree/master/src/modules) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
+| [bindings](https://github.com/robotology/icub-main/tree/master/src/modules) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 
 # [Q&A](https://github.com/robotology/QA)
 [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini)
