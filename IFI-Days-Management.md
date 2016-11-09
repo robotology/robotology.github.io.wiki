@@ -50,7 +50,7 @@
 #### 2-b. Training **Padawans**
 - Solve specific issue (or _virtual one_ to ease the training) together as in **exam-like context**.
 - Reinforce how to **use tools**: labels, trim notifications, mentions, best practices...
-- Once training is over, knights and masters will **start assigning padawans issues** that will be :pencil2:**due in 1 week**.
+- Once training is over, knights and masters will **start assigning padawans issues** that will be **due in :pencil2:1 week**.
 
 ### 3. Assigning Kudos
 
