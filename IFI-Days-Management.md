@@ -18,7 +18,7 @@
     - The **maintainer has the responsibility** to manage the issues and to get them done (or explain why he `wontfix` or he will `delay`) in a **reasonable amount of time** (:pencil2: 3 weeks max).
     - We can **rotate the responsibilities** among the maintainers on specific components/repositories, whereas other core components will benefit from a stable management.
 - Standardize the use of tools.
-    - Be uniform and strict in the use of **GitHub labels** (refer to this [proposal](https://github.com/robotology/robotology.github.io/issues/10)).
+    - Be uniform and strict in the use of **GitHub labels** (refer to this [proposal](/../issues/10)).
     - Start using [**`robotology.github.io`**](https://github.com/robotology/robotology.github.io).
 - Apply further our [**Robot Testing Framework**](http://robotology.github.io/robot-testing/index.html)
     - Give higher priority to **system tests** (e.g. demos).
