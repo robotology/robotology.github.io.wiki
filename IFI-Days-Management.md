@@ -3,10 +3,10 @@
 
 - **IFI Days will recur every two weeks on Thursday**. Please take note on your Calendar.
 - [x] We set up the following hierarchy for IFI contributors:
-    - [**robotology/ifi-younglings**](https://github.com/orgs/robotology/teams/ifi-younglings)
-    - [**robotology/ifi-padawans**](https://github.com/orgs/robotology/teams/ifi-padawans)
-    - [**robotology/ifi-knights**](https://github.com/orgs/robotology/teams/ifi-knights)
-    - [**robotology/ifi-masters**](https://github.com/orgs/robotology/teams/ifi-masters)
+    - [**IFI Younglings**](https://github.com/orgs/robotology/teams/ifi-younglings)
+    - [**IFI Padawans**](https://github.com/orgs/robotology/teams/ifi-padawans)
+    - [**IFI Knights**](https://github.com/orgs/robotology/teams/ifi-knights)
+    - [**IFI Masters**](https://github.com/orgs/robotology/teams/ifi-masters)
 - We did some brainstorming coming up with decisions regarding:
     1. How **masters** and **knights** could improve the impact of IFI Days.
     2. How **padawans** and **younglings** can be trained to help.
