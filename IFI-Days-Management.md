@@ -58,7 +58,7 @@ We could measure the quantity and quality of IFI contributors by weighting the n
 The resulting **kudos** will be used **to promote contributors to higher ranks**.
 
 | GitHub Search Keys | Weighting Factors |
-| :- | :-: |
+| :--- | :---: |
 | [`user:robotology is:closed assignee:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aclosed+assignee%3Apattacini) | 16 |
 | [`user:robotology is:closed -assignee:pattacini author:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aclosed+-assignee%3Apattacini+author%3Apattacini) | 8 |
 | [`user:robotology is:closed -assignee:pattacini -author:pattacini involves:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aclosed+-assignee%3Apattacini+-author%3Apattacini+involves%3Apattacini) | 4 |
