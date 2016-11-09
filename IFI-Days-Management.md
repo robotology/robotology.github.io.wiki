@@ -44,7 +44,7 @@
     - https://cgold.readthedocs.io/en/latest/overview.html.
     - http://www.yarp.it/tutorials.html.
     - http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html.
-    - <i class="icon-pencil"></i>...
+    - :pencil2:...
 - **Padawans will be tutoring** younglings.
 
 #### 2-b. Training **Padawans**
