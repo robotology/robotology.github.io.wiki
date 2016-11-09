@@ -2,7 +2,7 @@
 ### General Decisions
 
 - **IFI Days will recur every two weeks on Thursday**. Please take note on your Calendar.
-- <i class="icon-check"></i>We set up the following hierarchy for IFI contributors:
+- [x] We set up the following hierarchy for IFI contributors:
     - [**robotology/ifi-younglings**](https://github.com/orgs/robotology/teams/ifi-younglings)
     - [**robotology/ifi-padawans**](https://github.com/orgs/robotology/teams/ifi-padawans)
     - [**robotology/ifi-knights**](https://github.com/orgs/robotology/teams/ifi-knights)
@@ -14,7 +14,7 @@
 ### 1. For Masters and Knights
 
 - Agree on a development work plan (our big picture for the YARP/iCub future) to prioritize specific tasks and focus our efforts.
-- Specify [**Robotology Maintainers**](https://github.com/robotology/robotology.github.io/wiki/Robotology-Maintainers) (<i class="icon-pencil"></i>yet to be filled in).
+- Specify [**Robotology Maintainers**](https://github.com/robotology/robotology.github.io/wiki/Robotology-Maintainers) (:pencil2: yet to be filled in).
 	- The **maintainer has the responsibility** to manage the issues and to get them done (or explain why he `wontfix` or he will `delay`) in a **reasonable amount of time** (<i class="icon-pencil"></i> 3 weeks max).
 	- We can **rotate the responsibilities** among the maintainers on specific components/repositories, whereas other core components will benefit from a stable management.
 - Standardize the use of tools.
