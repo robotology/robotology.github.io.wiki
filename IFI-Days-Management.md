@@ -14,7 +14,7 @@
 ### 1. For Masters and Knights
 
 - Agree on a development work plan (our big picture for the YARP/iCub future) to prioritize specific tasks and focus our efforts.
-- Specify [**Robotology Maintainers**](https://github.com/robotology/robotology.github.io/wiki/Robotology-Maintainers) (:pencil2: yet to be filled in).
+- Specify [**Robotology Maintainers**](Robotology-Maintainers) (:pencil2: yet to be filled in).
     - The **maintainer has the responsibility** to manage the issues and to get them done (or explain why he `wontfix` or he will `delay`) in a **reasonable amount of time** (:pencil2: 3 weeks max).
     - We can **rotate the responsibilities** among the maintainers on specific components/repositories, whereas other core components will benefit from a stable management.
 - Standardize the use of tools.
