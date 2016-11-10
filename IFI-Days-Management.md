@@ -60,9 +60,9 @@ The resulting **kudos** will be used **to promote contributors to higher ranks**
 
 | GitHub Search Keys | Weighting Factors |
 | :--- | :---: |
-| [`user:robotology is:closed assignee:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aclosed+assignee%3Apattacini) | 16 |
-| [`user:robotology is:closed -assignee:pattacini author:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aclosed+-assignee%3Apattacini+author%3Apattacini) | 8 |
-| [`user:robotology is:closed -assignee:pattacini -author:pattacini involves:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aclosed+-assignee%3Apattacini+-author%3Apattacini+involves%3Apattacini) | 4 |
-| [`user:robotology is:open assignee:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aopen+assignee%3Apattacini) | 4 |  
-| [`user:robotology is:open -assignee:pattacini author:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aopen+-assignee%3Apattacini+author%3Apattacini) | 2 |
-| [`user:robotology is:open -assignee:pattacini -author:pattacini involves:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=user%3Arobotology+is%3Aopen+-assignee%3Apattacini+-author%3Apattacini+involves%3Apattacini) | 1 |
+| [`org:robotology is:closed assignee:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aclosed+assignee%3Apattacini) | 16 |
+| [`org:robotology is:closed -assignee:pattacini author:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aclosed+-assignee%3Apattacini+author%3Apattacini) | 8 |
+| [`org:robotology is:closed -assignee:pattacini -author:pattacini involves:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aclosed+-assignee%3Apattacini+-author%3Apattacini+involves%3Apattacini) | 4 |
+| [`org:robotology is:open assignee:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aopen+assignee%3Apattacini) | 4 |  
+| [`org:robotology is:open -assignee:pattacini author:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aopen+-assignee%3Apattacini+author%3Apattacini) | 2 |
+| [`org:robotology is:open -assignee:pattacini -author:pattacini involves:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aopen+-assignee%3Apattacini+-author%3Apattacini+involves%3Apattacini) | 1 |
