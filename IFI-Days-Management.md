@@ -54,7 +54,7 @@
 
 ### 3. Assigning Kudos
 
-We could measure the quantity and quality of IFI contributors by weighting the numbers of open/closed issues/PR that have been created/assigned/involved.
+We could measure the quantity and quality of IFI contributions by weighting the numbers of open/closed issues/PR that have been created/assigned/involved.
 
 The resulting **kudos** will be used **to promote contributors to higher ranks**.
 
