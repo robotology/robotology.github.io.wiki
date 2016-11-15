@@ -58,4 +58,4 @@ We could measure the quantity and quality of IFI contributions by weighting the 
 
 The resulting **kudos** will be used **to promote contributors to higher ranks**.
 
-To compute kudos, use the script [**`kudos.sh`**](scripts/kudos.sh).
+To compute kudos, use the script [**`kudos.sh`**](../blob/master/scripts/kudos.sh).
