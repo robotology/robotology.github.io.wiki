@@ -58,11 +58,4 @@ We could measure the quantity and quality of IFI contributions by weighting the 
 
 The resulting **kudos** will be used **to promote contributors to higher ranks**.
 
-| GitHub Search Keys | Weighting Factors |
-| :--- | :---: |
-| [`org:robotology is:closed assignee:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aclosed+assignee%3Apattacini) | 16 |
-| [`org:robotology is:closed -assignee:pattacini author:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aclosed+-assignee%3Apattacini+author%3Apattacini) | 8 |
-| [`org:robotology is:closed -assignee:pattacini -author:pattacini involves:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aclosed+-assignee%3Apattacini+-author%3Apattacini+involves%3Apattacini) | 4 |
-| [`org:robotology is:open assignee:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aopen+assignee%3Apattacini) | 4 |  
-| [`org:robotology is:open -assignee:pattacini author:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aopen+-assignee%3Apattacini+author%3Apattacini) | 2 |
-| [`org:robotology is:open -assignee:pattacini -author:pattacini involves:pattacini`](https://github.com/issues?utf8=%E2%9C%93&q=org%3Arobotology+is%3Aopen+-assignee%3Apattacini+-author%3Apattacini+involves%3Apattacini) | 1 |
+To compute kudos, use the script [**`kudos.sh`**](scripts/kudos.sh).
