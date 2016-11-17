@@ -56,7 +56,7 @@
 [@julijenv](https://github.com/issues?q=is%3Aopen%20assignee%3Ajulijenv)
 
 # [iol](https://github.com/robotology/iol)
-[@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini)
+[@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha)
 
 # [himrep](https://github.com/robotology/himrep)
 [@GiuliaP](https://github.com/issues?q=is%3Aopen%20assignee%3AGiuliaP)
