@@ -52,6 +52,17 @@
 [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini)
 [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha)
 
-
 # [icub-support](https://github.com/robotology/icub-support)
 [@julijenv](https://github.com/issues?q=is%3Aopen%20assignee%3Ajulijenv)
+
+# [iol](https://github.com/robotology/iol)
+[@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini)
+
+# [himrep](https://github.com/robotology/himrep)
+[@GiuliaP](https://github.com/issues?q=is%3Aopen%20assignee%3AGiuliaP)
+
+# [onthefly-recognition](https://github.com/robotology/onthefly-recognition)
+[@GiuliaP](https://github.com/issues?q=is%3Aopen%20assignee%3AGiuliaP)
+
+# [yarp.js](https://github.com/robotology/yarp.js)
+[@cciliber](https://github.com/issues?q=is%3Aopen%20assignee%3Acciliber)
