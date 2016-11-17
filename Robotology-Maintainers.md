@@ -8,7 +8,7 @@
 | [Continuous Integration](https://github.com/robotology/yarp/labels/Component%3A%20Continuous%20Integration)           | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) [@mbrunettini](https://github.com/issues?q=is%3Aopen%20assignee%3Ambrunettini) |
 | [Deprecated](https://github.com/robotology/yarp/labels/Component%3A%20Deprecated)                                     | -                                  |
 | [Devices](https://github.com/robotology/yarp/labels/Component%3A%20Devices)                                           | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) [@barbalberto](https://github.com/issues?q=is%3Aopen%20assignee%3Abarbalberto) [@traversaro](https://github.com/issues?q=is%3Aopen%20assignee%3Atraversaro) |
-| [Documentation](https://github.com/robotology/yarp/labels/Component%3A%20Documentation)                               | ? |
+| [Documentation](https://github.com/robotology/yarp/labels/Component%3A%20Documentation)                               | [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha) [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
 | [Examples](https://github.com/robotology/yarp/labels/Component%3A%20Examples)                                         | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 | [GUI - yarpbatterygui](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpbatterygui)             | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
 | [GUI - yarpdataplayer](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpdataplayer)             | [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha) |
@@ -43,13 +43,14 @@
 | Component                 | Maintainer                         |
 | ------------------------- |:----------------------------------:|
 | [libraries](https://github.com/robotology/icub-main/tree/master/src/libraries) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
-| [modules](https://github.com/robotology/icub-main/tree/master/src/modules) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
+| [modules](https://github.com/robotology/icub-main/tree/master/src/modules) | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha) |
 | [simulators](https://github.com/robotology/icub-main/tree/master/src/simulators) | [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha) |
-| [tools](https://github.com/robotology/icub-main/tree/master/src/tools) | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
+| [tools](https://github.com/robotology/icub-main/tree/master/src/tools) | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha) |
 | [bindings](https://github.com/robotology/icub-main/tree/master/bindings) | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 
 # [Q&A](https://github.com/robotology/QA)
 [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini)
+[@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha)
 
 
 # [icub-support](https://github.com/robotology/icub-support)
