@@ -1,21 +1,22 @@
 
-### General Decisions
+# General Decisions
 
-- **IFI Days will recur every two weeks on Thursday**. Please take note on your Calendar.
-- [x] We set up the following hierarchy for IFI contributors:
+**IFI Days will recur every two weeks on Thursday**. Please take note on your Calendar.
+
+- We set up the following hierarchy for IFI contributors:
     - [**IFI Younglings**](https://github.com/orgs/robotology/teams/ifi-younglings)
     - [**IFI Padawans**](https://github.com/orgs/robotology/teams/ifi-padawans)
     - [**IFI Knights**](https://github.com/orgs/robotology/teams/ifi-knights)
     - [**IFI Masters**](https://github.com/orgs/robotology/teams/ifi-masters)
 - We did some brainstorming coming up with decisions regarding:
-    1. How **masters** and **knights** could improve the impact of IFI Days.
-    2. How **padawans** and **younglings** can be trained to help.
+    - How **masters** and **knights** could improve the impact of IFI Days.
+    - How **padawans** and **younglings** can be trained to help.
 
-### 1. For Masters and Knights
+## For Masters and Knights
 
 - Agree on a development work plan (our big picture for the YARP/iCub future) to prioritize specific tasks and focus our efforts.
 - Specify [**Robotology Maintainers**](Robotology-Maintainers) (:pencil2: yet to be filled in).
-    - The **maintainer has the responsibility** to manage the issues and to get them done (or explain why he `wontfix` or he will `delay`) in a **reasonable amount of time** (:pencil2: 3 weeks max).
+    - The **maintainer has the responsibility** to manage the issues and to get them done (or explain why he `wontfix` or he will `delay`) in a **reasonable amount of time** (✅ 3 weeks max).
     - We can **rotate the responsibilities** among the maintainers on specific components/repositories, whereas other core components will benefit from a stable management.
 - Standardize the use of tools.
     - Be uniform and strict in the use of **GitHub labels** (refer to this [proposal](../issues/10)).
@@ -29,16 +30,17 @@
     - We need to appoint a **Project Manager** ([**@randaz81**](https://github.com/randaz81) seemed to have an idea).
 - **Techies** will be involved also in **demos' development**.
 
-### 2. IFI Academy
+## IFI Academy
 
 - **Don't pay effort in preparing training** beforehand.
 - Write up an **agenda** for the upcoming event.
 - Aim to keep frontal lessons at minimum while **favoring collaborative environment**.
-- Reserve :pencil2:**2 hours to training** within each event.
+- Reserve 📔**2 hours to training** within each event.
 
-#### 2-a. Training **Younglings**
+### Training **Younglings**
 - Welcoming: **check prerequisites** (e.g. C++, compilation steps...) and [**AOB**](https://docs.google.com/document/d/1AbbsKKDj0IKaD6USpnbxYye0QGlZ7wmbuX_KTiBwtJg/edit) (thanks [**@traversaro**](https://github.com/traversaro)).
 - Pointing to **tutorials**:
+    - http://www.cplusplus.com/doc/tutorial/
     - http://learngitbranching.js.org.
     - https://try.github.io/levels/1/challenges/1.
     - https://cgold.readthedocs.io/en/latest/overview.html.
@@ -47,12 +49,12 @@
     - :pencil2:...
 - **Padawans will be tutoring** younglings.
 
-#### 2-b. Training **Padawans**
+### Training **Padawans**
 - Solve specific issue (or _virtual one_ to ease the training) together as in **exam-like context**.
 - Reinforce how to **use tools**: labels, trim notifications, mentions, best practices...
-- Once training is over, knights and masters will **start assigning padawans issues** that will be **due in :pencil2:1 week**.
+- Once training is over, knights and masters will **start assigning padawans issues** that will be **due in ✅ 1 week**.
 
-### 3. Assigning Kudos
+## Assigning Kudos
 
 We could measure the quantity and quality of IFI contributions by weighting the numbers of open/closed issues/PR that have been created/assigned/involved.
 
