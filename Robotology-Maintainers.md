@@ -66,3 +66,6 @@
 
 # [yarp.js](https://github.com/robotology/yarp.js)
 [@cciliber](https://github.com/issues?q=is%3Aopen%20assignee%3Acciliber)
+
+# [robot-testing](https://github.com/robotology/robot-testing)
+[@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan)
