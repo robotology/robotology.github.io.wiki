@@ -69,3 +69,6 @@
 
 # [robot-testing](https://github.com/robotology/robot-testing)
 [@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan)
+
+# [ikart](https://github.com/robotology/ikart)
+[@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81)
