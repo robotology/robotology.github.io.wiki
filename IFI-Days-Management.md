@@ -1,7 +1,8 @@
 
 # General Decisions
 
-**IFI Days will recur every two weeks on Thursday**. Please take note on your Calendar.
+**IFI Days will recur every two weeks on Thursday**. We have a dedicate [Slack channel](https://icub-facility.slack.com/archives/ifi-days) to track IFI activities with an attached calendar for triggering notifications.
+We have also an active [community](https://plus.google.com/u/0/communities/116897884020660435466) on G+.
 
 - We set up the following hierarchy for IFI contributors:
     - [**IFI Younglings**](https://github.com/orgs/robotology/teams/ifi-younglings)
