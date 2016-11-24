@@ -48,6 +48,7 @@
     - [Yarp](http://www.yarp.it/tutorials.html).
     - [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
     - :pencil2:...
+- Giving **assignments** to complete within [vvv-school](https://github.com/vvv-school) classrooms.
 - **Padawans will be tutoring** younglings.
 
 ### Training **Padawans**
