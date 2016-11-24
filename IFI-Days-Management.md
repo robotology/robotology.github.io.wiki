@@ -23,7 +23,6 @@
     - Start using [**`robotology.github.io`**](https://github.com/robotology/robotology.github.io).
 - Apply further our [**Robot Testing Framework**](http://robotology.github.io/robot-testing/index.html)
     - Give higher priority to **system tests** (e.g. demos).
-    - [**@pattacini**](https://github.com/pattacini) will start adding tests on **Cartesian controllers**.
     - :pencil2:...
 - Finalize work on **iCubGazebo** in order to fully supersede **iCubSim**.
     - [**This list**](https://github.com/robotology/gazebo-yarp-plugins/issues/132) tracks what is still missing to achieve feature parity.
