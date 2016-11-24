@@ -40,12 +40,13 @@
 ### Training **Younglings**
 - Welcoming: **check prerequisites** (e.g. C++, compilation steps...) and [**AOB**](https://docs.google.com/document/d/1AbbsKKDj0IKaD6USpnbxYye0QGlZ7wmbuX_KTiBwtJg/edit) (thanks [**@traversaro**](https://github.com/traversaro)).
 - Pointing to **tutorials**:
-    - http://www.cplusplus.com/doc/tutorial/
-    - http://learngitbranching.js.org.
-    - https://try.github.io/levels/1/challenges/1.
-    - https://cgold.readthedocs.io/en/latest/overview.html.
-    - http://www.yarp.it/tutorials.html.
-    - http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html.
+    - [Tutorial on C++](http://www.cplusplus.com/doc/tutorial).
+    - [Learning Git](http://learngitbranching.js.org).
+    - [Try Git](https://try.github.io/levels/1/challenges/1).
+    - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf).
+    - [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
+    - [Yarp](http://www.yarp.it/tutorials.html).
+    - [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
     - :pencil2:...
 - **Padawans will be tutoring** younglings.
 
