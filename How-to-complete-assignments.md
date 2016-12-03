@@ -1,4 +1,4 @@
-We make use of [**GitHub Education**](https://education.github.com) platform to manage the assignments for the students.
+1. We make use of [**GitHub Education**](https://education.github.com) to manage the assignments for the students.
 
 - **Students** are required to follow these instructions:
     1. To start, click on the **invitation link** that teachers emailed you. A **new repository** will be spawned from this one, where you can provide your solution.
