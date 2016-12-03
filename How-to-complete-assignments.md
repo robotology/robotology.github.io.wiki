@@ -1,7 +1,7 @@
 1. We make use of [**GitHub Education**](https://education.github.com) to manage the assignments for the students.
 
 - **Students** are required to follow these instructions:
-    1. To start, click on the **invitation link** that teachers emailed you. A **new repository** will be spawned from this one, where you can provide your solution.
+    1. To start, click on the **invitation link** that teachers emailed you. A **new repository** will be spawned from the repository containing the starter code. You are required to provide your solution in this new repository.
     2. [Create a **new branch**](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/) from `master`; you may call it as your `username`.
     3. [**Clone**](http://gitref.org/creating/#clone) the repository to your computer.
     4. Fill in the **gaps** and [**commit**](http://gitref.org/basic/#commit) changes to complete your solution.
