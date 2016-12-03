@@ -1,4 +1,5 @@
-# How to complete the assignment
+We make use of [**GitHub Education**](https://education.github.com) platform to manage the assignments for the students.
+
 - **Students** are required to follow these instructions:
     1. To start, click on the **invitation link** that teachers emailed you. A **new repository** will be spawned from this one, where you can provide your solution.
     2. [Create a **new branch**](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/) from `master`; you may call it as your `username`.
@@ -18,10 +19,10 @@
         - To which **extent** are the requirements accomplished?
     3. Once the student has positively addressed all the points, **close the pull request without merging**.
 
-## Reviewing Notes for Teachers
+#### Reviewing Notes for Teachers
 In case the student **did not create a new branch**, you can still launch a PR based review by doing:
 
-1. Identify within the student repository the **last commit of the starter code** (i.e. the last commit done by the teacher in the `master` branch).
+1. Identify within the student repository the **last commit of the starter code**, which precedes the first commit done by the student in the `master` branch.
 2. Create a **new branch** from that commit; call it `review-teacherusername`.
 3. Start a **pull request** with `review-teachernusername` as _base branch_ and `master` as _compare branch_.
-4. You can now do **code review** as explained above.
+4. You can now do [**code review**](https://help.github.com/articles/about-pull-request-reviews) as explained above.
