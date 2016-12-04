@@ -8,7 +8,7 @@
     5. [**Push**](http://gitref.org/remotes/#push)/sync the changes up to GitHub.
     6. [Create a **pull request**](https://help.github.com/articles/creating-a-pull-request) (**PR**) with `master` as _base branch_ and `username` as _compare branch_.
     7. Within the PR, [**mention** any teacher](https://help.github.com/articles/basic-writing-and-formatting-syntax/#mentioning-users-and-teams) to turn in the assignment.
-    8. Address the points the teacher highlighted by **pushing your fixes** and **replying to the comments** directly from within the PR.
+    8. Address the points the teacher highlighted during the review by **pushing your fixes** and **replying to the comments** directly from within the PR.
     9. **Don't merge** and **don't close** the PR.
 
 - **Teachers** are required to follow these instructions:
