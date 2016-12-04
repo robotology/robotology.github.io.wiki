@@ -24,6 +24,6 @@
 In case the student **did not create a new branch**, you can still launch a PR based review by doing:
 
 1. Identify within the student repository the **last commit of the starter code**, which precedes the first commit done by the student in the `master` branch.
-2. [Create a **new branch** from that commit](https://github.com/blog/1377-create-and-delete-branches); call it `review-teacherusername`.
+2. **Navigate** to that commit and [create a **new branch**](https://github.com/blog/1377-create-and-delete-branches) out of it; call the branch `review-teacherusername`.
 3. Start a **pull request** with `review-teachernusername` as _base branch_ and `master` as _compare branch_.
 4. You can now do [**code review**](https://help.github.com/articles/about-pull-request-reviews) as explained above.
