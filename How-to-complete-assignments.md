@@ -13,9 +13,10 @@
 
 - **Teachers** are required to follow these instructions:
     1. Once created, you can then do [**code review**](https://help.github.com/articles/about-pull-request-reviews) with line-by-line feedback directly within the pull request.
-    2. Within the pull request, try to provide also a **brief summary** touching general remarks such as:
-        - Did the student **comment** the code sufficiently?
-        - Is the code **cross-compilable**?
+    2. Also, provide within the pull request a **brief summary** touching general remarks such as:
+        - Is the code sufficiently **commented**? What about **indentation** and **code style**?
+        - Is the code **cross-compilable**? Are there **warnings** still left?
+        - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
         - To which **extent** are the requirements accomplished?
     3. Once the student has positively addressed all the points, **close the pull request without merging**.
 
