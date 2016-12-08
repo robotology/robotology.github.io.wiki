@@ -8,7 +8,7 @@
 4. Fill in the **gaps** and [**commit**](http://gitref.org/basic/#commit) changes to complete your solution.
 5. [**Push**](http://gitref.org/remotes/#push)/sync the changes up to GitHub.
 6. [Create a **pull request**](https://help.github.com/articles/creating-a-pull-request) (**PR**) with `master` as _base branch_ and `username` as _compare branch_.
-7. Within the PR, [**mention** any teacher](https://help.github.com/articles/basic-writing-and-formatting-syntax/#mentioning-users-and-teams) to turn in the assignment.
+7. Within the PR, [**request** a review](https://help.github.com/articles/requesting-a-pull-request-review/) selecting a teacher to turn in the assignment.
 8. Address the points the teacher highlighted during the review by **pushing your fixes** and **replying to the comments** directly within the PR.
 9. **Don't merge** and **don't close** the PR.
 
