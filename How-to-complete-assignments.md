@@ -24,4 +24,4 @@
     - Is the code **cross-compilable**? Are there **warnings** still left?
     - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
     - To which **extent** are the requirements accomplished?
-3. Once the student has positively addressed all the points, **merge the PR** only if `master` is the _base branch_, otherwise just **close it**.
+3. Once the student has positively addressed all the points, **merge** the PR only if `master` is the _base branch_, otherwise just **close**.
