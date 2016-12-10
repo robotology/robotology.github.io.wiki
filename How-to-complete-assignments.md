@@ -17,11 +17,11 @@
 1. Once the student has created the PR, you can then do [**code review**](https://help.github.com/articles/about-pull-request-reviews) with line-by-line feedback. In case the student **did not create a new branch**, you can still launch a PR based review by doing:
     1. Within the student repository **navigate to the last commit of the starter code**, which precedes the first commit done by the student in the `master` branch.
     2. [Create a **new branch** off of that commit](https://github.com/blog/1377-create-and-delete-branches); call the branch `review-teacherusername`.
-    3. Start a **pull request** with `review-teachernusername` as _base branch_ and `master` as _compare branch_.
+    3. Start a **pull request** with `review-teacherusername` as _base branch_ and `master` as _compare branch_.
     4. You can now proceed with **code review**.
 2. Also, provide within the PR a **brief summary** touching general remarks such as:
     - Is the code sufficiently **commented**? What about **indentation** and **code style**?
     - Is the code **cross-compilable**? Are there **warnings** still left?
     - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
     - To which **extent** are the requirements accomplished?
-3. Once the student has positively addressed all the points, **merge** the PR only if `master` is the _base branch_, otherwise just **close** the PR.
+3. Once the student has positively addressed all the points, **merge the PR** only if `master` is the _base branch_, otherwise just **close the PR**.
