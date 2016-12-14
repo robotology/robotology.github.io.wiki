@@ -10,12 +10,12 @@
 6. [Create a **pull request**](https://help.github.com/articles/creating-a-pull-request) (**PR**) with `master` as _base branch_ and `username` as _compare branch_.
 7. [**Request** a teacher to review your PR](https://help.github.com/articles/requesting-a-pull-request-review/) to turn in the assignment.
 8. Address the points the teacher highlighted during the review by **pushing your fixes** and **replying to the comments** directly within the PR.
-9. **Don't merge** and **don't close** the PR.
+9. **Don't merge** and **don't close** the PR yourself.
 
 ### Instructions for **Teachers**
 
-1. Once the student has created the PR, you can then do [**code review**](https://help.github.com/articles/about-pull-request-reviews) with line-by-line feedback. In case the student **did not create a new branch**, you can still launch a PR based review by doing:
-    1. Within the student repository **navigate to the last commit of the starter code**, which precedes the first commit done by the student in the `master` branch.
+1. Once the student has created the PR, you can then do [**code review**](https://help.github.com/articles/about-pull-request-reviews) with line-by-line feedback. In case the student **did not create a new branch**, go blame the lounger 🔨😏. If your mood is good instead 😒, then you can still launch a PR based review by doing:
+    1. Within the new repository **navigate to the last commit of the starter code**, which precedes the first commit the student pushed to `master`.
     2. [Create a **new branch** off of that commit](https://github.com/blog/1377-create-and-delete-branches); call the branch `review-teacherusername`.
     3. Start a **pull request** with `review-teacherusername` as _base branch_ and `master` as _compare branch_.
     4. You can now proceed with **code review**.
@@ -25,4 +25,4 @@
     - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
     - To which **extent** are the requirements accomplished?
 3. Once the student has positively addressed all the points, **merge the PR** only if `master` is the _base branch_, otherwise just **close the PR**.
-4. Eventually, [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account.
+4. Eventually, arrange to [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account.
