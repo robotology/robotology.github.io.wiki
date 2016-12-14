@@ -25,4 +25,4 @@
     - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
     - To which **extent** are the requirements accomplished?
 3. Once the student has positively addressed all the points, **merge the PR** only if `master` is the _base branch_, otherwise just **close the PR**.
-4. Eventually, [transfer the ownership](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account.
+4. Eventually, [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account.
