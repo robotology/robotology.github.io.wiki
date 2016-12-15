@@ -2,15 +2,15 @@
 
 ### Instructions for **Students**
 
-1. To start, click on the **invitation link** the teachers emailed you. A **new repository** will be spawned from the repository containing the _starter code_. You are required to provide your solution in this new repository.
+1. To start, click on the **invitation link** 🔘 the teachers emailed you. A **new repository** will be spawned from the repository containing the _starter code_. You are required to provide your solution in this new repository.
 2. [Create a **new branch**](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/) from `master`; you may call it as your `username`.
 3. [**Clone**](http://gitref.org/creating/#clone) the repository to your computer.
-4. Fill in the **gaps** and [**commit**](http://gitref.org/basic/#commit) changes to complete your solution.
+4. Fill in the **gaps** and [**commit**](http://gitref.org/basic/#commit) changes to complete your solution ☕️☕️
 5. [**Push**](http://gitref.org/remotes/#push)/sync the changes up to GitHub.
 6. [Create a **pull request**](https://help.github.com/articles/creating-a-pull-request) (**PR**) with `master` as _base branch_ and `username` as _compare branch_.
-7. [**Request** a teacher to review your PR](https://help.github.com/articles/requesting-a-pull-request-review/) to turn in the assignment.
-8. Address the points the teacher highlighted during the review by **pushing your fixes** and **replying to the comments** directly within the PR.
-9. **Don't merge** and **don't close** the PR yourself.
+7. [**Request** a teacher to review your PR](https://help.github.com/articles/requesting-a-pull-request-review/) ✋ to turn in the assignment.
+8. Address the points the teacher highlighted during the review 📝 by **pushing your fixes** and **replying to the comments** directly within the PR 🎓
+9. 💣 **Don't merge** and **don't close** the PR yourself 🔫
 
 ### Instructions for **Teachers**
 
@@ -24,5 +24,5 @@
     - Is the code **cross-compilable**? Are there **warnings** still left?
     - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
     - To which **extent** are the requirements accomplished?
-3. Once the student has positively addressed all the points, **merge the PR** only if `master` is the _base branch_, otherwise just **close the PR**.
-4. Eventually, arrange to [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account.
+3. Once the student has positively addressed all the points 👍🎉, **merge the PR** only if `master` is the _base branch_, otherwise just **close the PR** 👈
+4. Eventually, arrange to [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account 💰
