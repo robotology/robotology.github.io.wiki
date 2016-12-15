@@ -57,10 +57,10 @@ We have also an active community on [![iCub Research](http://ssl.gstatic.com/ima
 - Reinforce how to **use tools**: labels, trim notifications, mentions, best practices...
 - Once training is over, knights and masters will **start assigning padawans issues** that will be **due in ✅ 1 week**.
 
-## Assigning Kudos
+## Assigning Midi-chlorians
 
 We could measure the quantity and quality of IFI contributions by weighting the numbers of open/closed issues/PR that have been created/assigned/involved.
 
-The resulting **kudos** will be used **to promote contributors to higher ranks**.
+The resulting [**midi-chlorians**](http://starwars.wikia.com/wiki/Midi-chlorian) will be used **to promote contributors to higher ranks**.
 
-To compute kudos, use the script [**`kudos.sh`**](../blob/master/scripts/kudos.sh).
+To compute midi-chlorians, use the script [**`midi-chlorians.sh`**](../blob/master/scripts/midi-chlorians.sh).
