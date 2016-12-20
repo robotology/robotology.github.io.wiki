@@ -19,7 +19,7 @@
     2. [Create a **new branch** off of that commit](https://github.com/blog/1377-create-and-delete-branches); call the branch `review-teacherusername`.
     3. Start a **pull request** with `review-teacherusername` as _base branch_ and `master` as _compare branch_.
     4. You can now proceed with **code review**.
-2. Also, provide within the PR a **brief summary** touching general remarks such as:
+2. Also, provide within the PR a **brief summary** including, but not limited to, the following general remarks:
     - Is the code sufficiently **commented**? What about **indentation** and **code style**?
     - Is the code **cross-compilable**? Are there **warnings** still left?
     - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
