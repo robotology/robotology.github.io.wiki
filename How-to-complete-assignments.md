@@ -26,3 +26,9 @@
     - To which **extent** are the requirements accomplished?
 3. Once the student has positively addressed all the points 👍🎉, **merge the PR** only if `master` is the _base branch_, otherwise just **close the PR** 👈
 4. Finally, arrange to [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account 💰
+
+Sometimes, it might be beneficial to commit code to student's repository. To this end, follow these steps:
+
+1. **Create the branch** `review-teacherusername` off of the student's solution.
+2. **Commit** new code to `review-teacherusername`.
+3. **Open the PR**.
