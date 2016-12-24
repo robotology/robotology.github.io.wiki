@@ -41,8 +41,8 @@ We have also an active community on [![iCub Research](http://ssl.gstatic.com/ima
 ### Training **Younglings**
 - Welcoming: **check prerequisites** (e.g. C++, compilation steps...) and [**AOB**](https://docs.google.com/document/d/1AbbsKKDj0IKaD6USpnbxYye0QGlZ7wmbuX_KTiBwtJg/edit) (thanks [**@traversaro**](https://github.com/traversaro)).
 - Pointing to **tutorials**:
-    - [Ubuntu: A beginner's Guide](http://www.makeuseof.com/tag/ubuntu-an-absolute-beginners-guide/)
-    - [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php)
+    - [Ubuntu: A beginner's Guide](http://www.makeuseof.com/tag/ubuntu-an-absolute-beginners-guide).
+    - [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php).
     - [Tutorial on C++](http://www.cplusplus.com/doc/tutorial).
     - [Learning Git](http://learngitbranching.js.org).
     - [Try Git](https://try.github.io/levels/1/challenges/1).
