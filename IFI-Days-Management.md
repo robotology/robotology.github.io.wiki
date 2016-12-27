@@ -47,6 +47,7 @@ We have also an active community on [![iCub Research](http://ssl.gstatic.com/ima
     - [Learning Git](http://learngitbranching.js.org).
     - [Try Git](https://try.github.io/levels/1/challenges/1).
     - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf).
+    - [The complete guide to Git](https://git-scm.com/doc).
     - [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
     - [Yarp](http://www.yarp.it/tutorials.html).
     - [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
