@@ -52,7 +52,7 @@ We have also an active community on [![iCub Research](http://ssl.gstatic.com/ima
     - [Yarp](http://www.yarp.it/tutorials.html).
     - [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
     - :pencil2:...
-- How to trim (survive) [GitHub notifications](https://help.github.com/articles/about-notifications). Disable them all is not a solution 😏
+- How to trim (survive) [GitHub notifications](https://help.github.com/articles/about-notifications). Disable them all is not an option 😏
 - Giving **assignments** to complete within [vvv-school](https://github.com/vvv-school) classrooms.
 - **Padawans will be tutoring** younglings.
 
