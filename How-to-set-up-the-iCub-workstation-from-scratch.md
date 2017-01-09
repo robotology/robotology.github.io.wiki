@@ -85,7 +85,8 @@ You can troubleshoot problems following the previous-mentioned steps.
  20. Use the _iCubStartup-noblades_ script in `yarpmanager` to start
      - `yarpLogger`
      - `yarprobotinterface`
-     - The robot should be now in **home** position **PICTURE?**
+     - The robot should be now in **home** position  
+       ![iCub home position](https://github.com/robotology/robotology.github.io/blob/master/misc/icub_home.jpg)
          - If the robot does not start or it is not in home position:
              - look for errors in the logger
              - close, or kill, `yarprobotinterface`; turn off the **Motor** switch and repeat the startup procedure.
