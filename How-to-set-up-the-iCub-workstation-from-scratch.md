@@ -17,6 +17,8 @@ This wiki page describes the full procedure to properly set-up iCub from scratch
 
        ℹ️ It is worth noticing that, when outside our labs, the switch works in place of the **local** infrastructure available within our labs.
 
+       ![INT/EXT LAN ports](https://github.com/robotology/robotology.github.io/blob/master/misc/icub_lan.jpg)
+
  3. Turn on the red switch at the back of the server.
 
  4. Take the "fault" stop button (emergency nuclear bomb-like red button) out of the back of the server and ensure it is not pressed (aka _faulted_).
@@ -56,12 +58,14 @@ You can troubleshoot problems following the previous-mentioned steps.
 
  12. Make sure the Motors and CPU switches are off.
 
- 13. Connect the “umbilical cord to iCub” while power supply is off.
+ 13. Connect the “umbilical cord to iCub” while power supply is off.  
+ ![Umbilical cord](https://github.com/robotology/robotology.github.io/blob/master/misc/umbilical_cord.jpg)
 
- 14. Turn on the pc-104 and iCub power supply triggering the switches on the server box.
+ 14. Turn on the pc-104 and iCub power supply triggering the switches on the server box.  
 ℹ️ Voltages are around 13V and 40V for, respectively, pc-104 and motors.
 
- 15. Turn on the **CPU** switch: this will start pc104. `ping` it until there is a response.
+ 15. Turn on the **CPU** switch: this will start pc104. `ping` it until there is a response.  
+![iCub switches](https://github.com/robotology/robotology.github.io/blob/master/misc/icub_switches.jpg)
 
  16. On one of the two laptops, usually the one labeled with the lower number, i.e. icub21 laptop for the icub21 and icub22 laptop pair, run
      - `icub-cluster.py` - Cluster manager, to start `yarprun` everywhere
@@ -69,7 +73,7 @@ You can troubleshoot problems following the previous-mentioned steps.
          - Select the machines connected of the current iCub setup (if you followed this guide, they are the two laptops, say icub21 and icub22, and the CUDA, say icub-cuda).
          - Click “_Run selected_” (this does ssh and starts all local `yarpruns`).
          - The little box next to the PC name should be marked with a green check mark: all machines are now fully available!
-         - Go to the Windows PC: click start; all programs; startup; **PROGRAM NAME?**
+         - Go to the Windows PC: click start -> all programs -> startup -> **yarprun_icub_win1.bat**
      - Leave the `icub-cluster.py` minimized, **don't close it**.
 
  17. Put the iCub into an upright start-up, symmetrical  position.
@@ -93,7 +97,10 @@ You can troubleshoot problems following the previous-mentioned steps.
      - _Skin_Gui_All_ - run, connect, calibrate skin (binarization filter better off)
 
 # Shutdown
-Once the work is done, it is both a correct/professional way of working and a mark of respect to the other collegues, to leave the iCub, and all the connected computers, in a good condition so that anyone coming next will not spend time cleaning and restoring the system.
+🔫💣🔪🗡☠️ **_Once the work is done, it is both a correct/professional way of working and a mark of respect to the other colleagues, to leave the iCub, and all the connected computers, in a good condition so that anyone coming next will not spend time cleaning and restoring the system._** ☠️🔫💣🔪🗡
+
+ℹ️_Should you have any problem/issue prohibiting you clean up the workstation, please give notice about it to someone._
+⚠️_Should you find the workstation messed up, please report it to any superior._
 
  1. Close all your running modules.
 
@@ -166,7 +173,10 @@ A (unfortunately) common case scenario is when a part of the robot brake, but yo
 The iCub platform uses [**icub-contrib-common**](https://github.com/robotology/icub-contrib-common) to make an hard separation between core programs running on the machine (e.g. programs under /usr/local/bin) and the one installed from users.
 
 To prepare your code to be compiled and installed on iCub, follow this [wiki](https://wiki.icub.org/wiki/Simple_template_for_modules_in_contrib).
-You can then build your code locally in the user's temp folder **FOLDER?** (cmake and make toolchain) and install it.
+Users are allowed to have a personal **_temporary_** folder under `/home/tmp_YOURNAME` (e.g. `/home/tmp_claudio`).
+You can then build your code in said temporary folder (via cmake and make toolchain) and install it.
+
+⚠️ **Beware: User temporary folders are temporary!** They are not usually deleted at any given time, but during maintenence they may be wiped without any notice. Do not consider them as a reliable and safe place of any kind to store your work or ongoing process. Always make a copy of any saved data and push any change of your code to your remote repositories!
 
 This will get your code in `/usr/local/src/robot/iCubContrib` folder, where bin, context, and application files can be found.
 In particular in
