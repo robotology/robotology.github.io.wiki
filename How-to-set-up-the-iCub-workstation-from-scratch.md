@@ -98,7 +98,7 @@ You can troubleshoot problems following the previous-mentioned steps.
      - _Skin_Gui_All_ - run, connect, calibrate skin (binarization filter better off)
 
 # Shutdown
-🔫💣🔪🗡☠️ **_Once the work is done, it is both a correct/professional way of working and a mark of respect to the other colleagues, to leave the iCub, and all the connected computers, in a good condition so that anyone coming next will not spend time cleaning and restoring the system._** ☠️🔫💣🔪🗡
+☠️☠️☠️ **_Once the work is done, it is both a correct/professional way of working and a mark of respect to the other colleagues, to leave the iCub, and all the connected computers, in a good condition so that anyone coming next will not spend time cleaning and restoring the system._** ☠️☠️☠️
 
 ℹ️_Should you have any problem/issue prohibiting you clean up the workstation, please give notice about it to someone._
 ⚠️_Should you find the workstation messed up, please report it to any superior._
