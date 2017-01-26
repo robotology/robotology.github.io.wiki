@@ -164,7 +164,7 @@ A (unfortunately) common case scenario is when a part of the robot brake, but yo
 
  4. If the local config file does not exist, there is only the canonical in the build path, then create a local one using `yarp-config --import`.
 
- 5. Copy the _.xml_ file with a descriptive name (e.g. icub_no_legs.xml) and comment/remove lines in it referring to _.ini_ files corresponding to the parts to be disabled.
+ 5. Copy the _.xml_ file with a descriptive name (e.g. icub_no_legs.xml) and **comment/remove** lines in it referring to _.xml_ files corresponding to the parts to be **disabled/enabled**.
 
  6. Modify the _yarprobotinterface.ini_ so that it will point to the new .xml file where the disabled parts have been commented.
      - You also need to modify applications according to the parts being disabled. As an example, the way that `gravityCompensator` and `wholeBodyDynamics` are launched is different if the iCub is run without legs: you need to add `--no_legs` to their argument list.
