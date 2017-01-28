@@ -68,6 +68,6 @@ We have also an active community on [![iCub Research](http://ssl.gstatic.com/ima
 
 We could measure the quantity and quality of IFI contributions by weighting the numbers of open/closed issues/PR that have been created/assigned/involved.
 
-The resulting [**midi-chlorians**](http://starwars.wikia.com/wiki/Midi-chlorian) will be used **to promote contributors to higher ranks**.
+The resulting **robo-chlorians will be used to promote contributors to higher ranks**.
 
-To compute midi-chlorians, use the script [**`midi-chlorians.sh`**](../blob/master/scripts/midi-chlorians.sh).
+To compute midi-chlorians, use the script [**`robo-chlorians.sh`**](../blob/master/scripts/robo-chlorians.sh).
