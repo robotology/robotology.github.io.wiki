@@ -64,10 +64,10 @@ We have also an active community on [![iCub Research](http://ssl.gstatic.com/ima
 - Reinforce how to **use tools**: labels, trim notifications, mentions, best practices...
 - Once training is over, knights and masters will **start assigning padawans issues** that will be **due in ✅ 1 week**.
 
-## Assigning Midi-chlorians
+## Assigning Robo-chlorians
 
 We could measure the quantity and quality of IFI contributions by weighting the numbers of open/closed issues/PR that have been created/assigned/involved.
 
 The resulting **robo-chlorians will be used to promote contributors to higher ranks**.
 
-To compute midi-chlorians, use the script [**`robo-chlorians.sh`**](../blob/master/scripts/robo-chlorians.sh).
+To compute robo-chlorians, use the script [**`robo-chlorians.sh`**](../blob/master/scripts/robo-chlorians.sh).
