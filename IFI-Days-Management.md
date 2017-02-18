@@ -51,6 +51,7 @@ We have also an active community on [![iCub Research](http://ssl.gstatic.com/ima
     - [Interactive Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html).
     - [The complete guide to Git](https://git-scm.com/doc).
     - [Hello World in GitHub](https://guides.github.com/activities/hello-world).
+    - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources).
     - [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
     - [Yarp](http://www.yarp.it/tutorials.html).
     - [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
