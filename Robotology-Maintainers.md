@@ -3,7 +3,7 @@
 | Component                                                                                                             | Maintainer |
 | --------------------------------------------------------------------------------------------------------------------- |:----------:|
 | [Bindings](https://github.com/robotology/yarp/labels/Component%3A%20Bindings)                                         | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
-| [Carriers](https://github.com/robotology/yarp/labels/Component%3A%20Carriers)                                         | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) [@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan) |
+| [Carriers](https://github.com/robotology/yarp/labels/Component%3A%20Carriers)                                         | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) [@Nicogene](https://github.com/issues?q=is%3Aopen%20assignee%3ANicogene) |
 | [CMake](https://github.com/robotology/yarp/labels/Component%3A%20CMake)                                               | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 | [Continuous Integration](https://github.com/robotology/yarp/labels/Component%3A%20Continuous%20Integration)           | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) [@mbrunettini](https://github.com/issues?q=is%3Aopen%20assignee%3Ambrunettini) |
 | [Deprecated](https://github.com/robotology/yarp/labels/Component%3A%20Deprecated)                                     | -                                  |
@@ -14,8 +14,8 @@
 | [GUI - yarpdataplayer](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpdataplayer)             | [@vtikha](https://github.com/issues?q=is%3Aopen%20assignee%3Avtikha) |
 | [GUI - yarplaserscannergui](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarplaserscannergui)   | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
 | [GUI - yarplogger](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarplogger)                     | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
-| [GUI - yarpmanager](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpmanager)                   | [@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan) |
-| [GUI - yarpmanager++](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpmanager++)               | [@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan) |
+| [GUI - yarpmanager](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpmanager)                   | [@Nicogene](https://github.com/issues?q=is%3Aopen%20assignee%3ANicogene) |
+| [GUI - yarpviz](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpviz)                           | [@Nicogene](https://github.com/issues?q=is%3Aopen%20assignee%3ANicogene) |
 | [GUI - yarpmotorgui](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpmotorgui)                 | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
 | [GUI - yarpscope](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpscope)                       | ? |
 | [GUI - yarpview](https://github.com/robotology/yarp/labels/Component%3A%20GUI%20-%20yarpview)                         | ? |
@@ -31,12 +31,12 @@
 | [Tool - yarp](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarp)                               | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 | [Tool - yarpdatadumper](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpdatadumper)           | [@pattacini](https://github.com/issues?q=is%3Aopen%20assignee%3Apattacini) |
 | [Tool - yarplogger-console](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarplogger-console)   | [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81) |
-| [Tool - yarpmanager-console](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpmanager-console) | [@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan) |
+| [Tool - yarpmanager-console](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpmanager-console) | [@Nicogene](https://github.com/issues?q=is%3Aopen%20assignee%3ANicogene) |
 | [Tool - yarprobotinterface](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarprobotinterface)   | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 | [Tool - yarpros](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpros)                         | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
 | [Tool - yarprun](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarprun)                         | [@ale-git](https://github.com/issues?q=is%3Aopen%20assignee%3Aale-git) |
 | [Tool - yarpserver](https://github.com/robotology/yarp/labels/Component%3A%20Tool%20-%20yarpserver)                   | [@drdanz](https://github.com/issues?q=is%3Aopen%20assignee%3Adrdanz) |
-
+| [RTF Plugins](https://github.com/robotology/yarp/labels/Component%3A%20RTF%20Plugins)                                 | [@aerydna](https://github.com/issues?q=is%3Aopen%20assignee%3Aaerydna) |
 
 # [icub-main](https://github.com/robotology/yarp)
 
@@ -68,7 +68,7 @@
 [@cciliber](https://github.com/issues?q=is%3Aopen%20assignee%3Acciliber)
 
 # [robot-testing](https://github.com/robotology/robot-testing)
-[@apaikan](https://github.com/issues?q=is%3Aopen%20assignee%3Aapaikan)
+[@aerydna](https://github.com/issues?q=is%3Aopen%20assignee%3Aaerydna)
 
 # [ikart](https://github.com/robotology/ikart)
 [@randaz81](https://github.com/issues?q=is%3Aopen%20assignee%3Arandaz81)
